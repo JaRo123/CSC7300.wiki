@@ -2,7 +2,7 @@ Project Technical Report for CSC 7300: Bioinformatics I: Biological Databases an
 ### Project Title: Analyze the results of silicon starvation in a diatom algae paper (GEO accession: GSE75651)
 
 ### 1. Introduction
-One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels.
+One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels [1].
 [Fig 1.](https://drive.google.com/open?id=0B7OBdu881I18amxXR2tYTHJlYjg) A picture of diatoms
 
 ### 2. Methods
