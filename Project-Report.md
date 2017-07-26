@@ -4,7 +4,7 @@ Project Technical Report for CSC 7300: Bioinformatics I: Biological Databases an
 ### 1. Introduction
 One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels [1].
 [Fig 1.](https://github.com/JaRo123/CSC7300/blob/master/Javad/unnamed-chunk-1-1.png) A picture of diatoms
-
+![](https://github.com/JaRo123/CSC7300/blob/master/Javad/unnamed-chunk-1-1.png)
 ### 2. Methods
 The data for this project has downloaded from GEO website for GSE75651. I have used the Analyze with GEO2R tools [2]. The whole experiment has been performed in a replicate manner. The control for this experiment is considered Silicon starvation at time 0 hr. Here the control samples are: GSM1961263 and GSM1961264
 
