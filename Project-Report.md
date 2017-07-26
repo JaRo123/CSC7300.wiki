@@ -27,8 +27,9 @@ Fig. 2. The controls data before normalization
 ![Fig. 3](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig.%203.jpg)
 Fig. 3. The Experiment data before normalization 
 
-
-
+I used log2 transformation for the data. Fig. 4. shows some of the top results.
+![Fig. 4](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig.%204.jpg)
+Fig. 4. log2 transform of the data, some of the top results
 
 
 
