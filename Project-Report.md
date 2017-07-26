@@ -20,9 +20,19 @@ After 24 hours: GSM1961273 GSM1961274.
 In the article they have collected both microarray data and RNA-Seq data. In the data set for 12 samples they have 15,414 features. 
 
 ### 4. Results
-The results of Controls before normalization is presented in Fig. 2.
+The results of Controls and Experiments before normalization is presented in Fig. 2 and Fig. 3.
 ![Fig. 2.](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig.%202..jpg)
 Fig. 2. The controls data before normalization 
+
+![Fig. 3](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig.%203.jpg)
+Fig. 3. The Experiment data before normalization 
+
+
+
+
+
+
+
 ### 5. Discussion
 After creating the volcano plot we can see huge amount of genes are significantly differentially expressed. This is similar to the finding of the article.
 
