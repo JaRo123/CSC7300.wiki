@@ -22,6 +22,6 @@ In the article they have collected both microarray data and RNA-Seq data. In the
 ### 5. Discussion
 
 ### 6. Bibliography
-- Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
+1- Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
 
 2- Analyze with GEO2R https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE75651
