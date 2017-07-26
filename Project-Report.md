@@ -34,6 +34,31 @@ Fig. 4. log2 transform of the data, some of the top results
 ![Fig. 5.](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig.%205..jpg)
 Fig. 5. Box plot of both control and experiment samples data after log 2 transformation
 
+![Fig. 6.](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%206..jpg)
+Fig. 6. The volcano plot of all data
+
+
+
+Fig. 7. The Volcano plot of the top 250 data
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### 5. Discussion
 After creating the volcano plot we can see huge amount of genes are significantly differentially expressed. This is similar to the finding of the article.
 
