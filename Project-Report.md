@@ -3,7 +3,7 @@ Project Technical Report for CSC 7300: Bioinformatics I: Biological Databases an
 
 ### 1. Introduction
 One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels.
-
+![](https://drive.google.com/open?id=0B7OBdu881I18amxXR2tYTHJlYjg)
 
 ### 2. Methods
 
