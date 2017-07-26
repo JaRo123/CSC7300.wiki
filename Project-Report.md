@@ -27,3 +27,5 @@ After creating the volcano plot we can see huge amount of genes are significantl
 1- Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
 
 2- Analyze with GEO2R https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE75651
+
+3- PCA, 3D Visualization, and Clustering in R, 2013, http://planspace.org/2013/02/03/pca-3d-visualization-and-clustering-in-r/
