@@ -6,8 +6,16 @@ One of the most productive and successful photosynthetic taxa on Earth is Diatom
 [Fig 1.](https://drive.google.com/open?id=0B7OBdu881I18amxXR2tYTHJlYjg) A picture of diatoms
 
 ### 2. Methods
-The data for this project has downloaded from GEO website for GSE75651. I have used the Analyze with GEO2R tools [2]. The whole experiment has been performed in a replicate manner. The control for this experiment is considered Silicon starvation at time 0 hr.
+The data for this project has downloaded from GEO website for GSE75651. I have used the Analyze with GEO2R tools [2]. The whole experiment has been performed in a replicate manner. The control for this experiment is considered Silicon starvation at time 0 hr. Here the control samples are: GSM1961263 and GSM1961264
+The experiment samples are taken in different time periods:
+After 4 hours: GSM1961265 GSM1961266
+After 8 hours: GSM1961267 GSM1961268
+After 12 hours: GSM1961269 GSM1961270
+After 18 hours: GSM1961271 GSM1961272
+After 24 hours: GSM1961273 GSM1961274.
+
 ### 3. Data description
+In the article they have collected both microarray data and RNA-Seq data. In the data set for 12 samples they have 15,414 features. 
 
 ### 4. Results
 
@@ -15,4 +23,5 @@ The data for this project has downloaded from GEO website for GSE75651. I have u
 
 ### 6. Bibliography
 - Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
+
 2- Analyze with GEO2R https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE75651
