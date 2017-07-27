@@ -42,7 +42,9 @@ Fig. 5. Box plot of both control and experiment samples data after log 2 transfo
 
 ![Fig. 6.](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%206..jpg)
 Fig. 6. The volcano plot of all data
-
+This graph is similar to the results achieved by the article. According to the article, a large number of total gene models were significantly differentially expressed in both the microarray (n = 5073) and RNA-Seq (n = 7024) experiments, and 4038 of those genes were common to both. 
+Our Graph also sho that a large number of genes are _significantly differentially expressed_. 
+I created the top 250 genes in the graph as it is appears in the figure 7. 
 
 ![Fig. 7](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%207..jpg)
 Fig. 7. The Volcano plot of the top 250 data
@@ -62,6 +64,7 @@ Fig. 10. Heat Maps for Samples and Experiments vs top selected expression cluste
 
 There are some similarities between the graph I produced and the one is presented in the article. The graph is a heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance relative to 0 h at the five experimental time points for microarray data (MA4, MA8, MA12, MA18, MA24) and RNA-Seq data (RS4, RS8, RS12, RS18, RS24).
 ![Fig.11](https://github.com/JaRo123/CSC7300/blob/master/Project/Article.JPG)
+
 Fig. 11. Graph presented in the article 
 
 
