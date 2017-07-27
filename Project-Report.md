@@ -6,8 +6,11 @@ One of the most productive and successful photosynthetic taxa on Earth is Diatom
 A picture of diatoms is presented if Fig. 1.
 ![Fig. 1](https://github.com/JaRo123/CSC7300/blob/master/Project/diatoms.jpg)
 Fig. 1. Diatoms Algae
+
+Some species of algae contain a source of high value chemicals products which can be used in many health-promoting natural, therapeutic and biofuel applications. Understanding the genome of specific algae can be very helpful in promoting growth of the species of interest, modified the algae that can grow in harsh environmental condition, and to achieve economically feasible and environmentally sustainable strains with high-quality and productivity [2]. Nowadays sequencing algal genomes is part of research in many labs around the world. Different tasks are performing to analyze the DNA, RNA and protein sequences and structures of the algae. In my research as a here at WSU, I am specifically interested in growth of microalgae with high lipid content for biofuel production. This projects helps me to have a new understanding about the effect of nutrient starvation on algae. 
+
 ### 2. Methods
-The data for this project has downloaded from GEO website for GSE75651. I have used the Analyze with GEO2R tools [2]. The whole experiment has been performed in a replicate manner. The control for this experiment is considered Silicon starvation at time 0 hr. Here the control samples are: GSM1961263 and GSM1961264
+The data for this project has downloaded from GEO website for GSE75651. I have used the Analyze with GEO2R tools [3]. The whole experiment has been performed in a replicate manner. The control for this experiment is considered Silicon starvation at time 0 hr. Here the control samples are: GSM1961263 and GSM1961264
 
 The experiment samples are taken in different time periods:
 After 4 hours: GSM1961265 GSM1961266
@@ -66,7 +69,7 @@ Fig. 13. Clustering for the Scatter plot between two controls
 ![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
 Fig. 14. Cluster in some of the top samples
 
-This section of the report are based on the following reference [3]. 
+This section of the report are based on the following reference [4]. 
 ![Fig. 15](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2015.JPG)
 Fig. 15. PCA Plot and biplot for Comp1 vs Comp2
 
@@ -83,6 +86,9 @@ After creating the volcano plot we can see huge amount of genes are significantl
 ### 6. Bibliography
 1- Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
 
-2- Analyze with GEO2R https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE75651
+2- Guihéneuf, Freddy, Asif Khan, and Lam-Son P. Tran. "Genetic Engineering: A Promising Tool to Engender Physiological, Biochemical, and Molecular Stress Resilience in Green Microalgae." Frontiers in plant science 7 (2016).
 
-3- PCA, 3D Visualization, and Clustering in R, 2013, http://planspace.org/2013/02/03/pca-3d-visualization-and-clustering-in-r/
+3- Analyze with GEO2R https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE75651
+
+4- PCA, 3D Visualization, and Clustering in R, 2013, http://planspace.org/2013/02/03/pca-3d-visualization-and-clustering-in-r/
+
