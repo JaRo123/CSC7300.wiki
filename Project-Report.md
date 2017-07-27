@@ -54,8 +54,11 @@ Fig. 9. Cluster Dendrogram
 ![Fig. 10](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2010.JPG)
 Fig. 10. Heat Maps for Samples and Experiments vs top results
 
+![Fig. 11](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2011.jpg)
+Fig. 11. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
 
-
+![Fig. 12](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2012.jpg)
+Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster between two Control
 
 
 
