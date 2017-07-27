@@ -56,10 +56,13 @@ Fig. 8. Heat Maps for Samples and Experiments
 ![Fig. 9](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%209.jpg)
 Fig. 9. Cluster Dendrogram
 
-Heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance are presented in the following graph.
+Heatmap for top selected expression clusters is presented in the following graph.
 ![Fig. 10](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2010.JPG)
 Fig. 10. Heat Maps for Samples and Experiments vs top selected expression clusters
 
+There are some similarities between the graph I produced and the one is presented in the article. The graph is a heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance relative to 0 h at the five experimental time points for microarray data (MA4, MA8, MA12, MA18, MA24) and RNA-Seq data (RS4, RS8, RS12, RS18, RS24).
+
+Fig. 11. Graph presented in the article 
 ![Fig. 11](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2011.jpg)
 Fig. 11. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
 
