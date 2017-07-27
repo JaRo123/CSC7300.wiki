@@ -61,33 +61,35 @@ Heatmap for top selected expression clusters is presented in the following graph
 Fig. 10. Heat Maps for Samples and Experiments vs top selected expression clusters
 
 There are some similarities between the graph I produced and the one is presented in the article. The graph is a heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance relative to 0 h at the five experimental time points for microarray data (MA4, MA8, MA12, MA18, MA24) and RNA-Seq data (RS4, RS8, RS12, RS18, RS24).
-
+https://github.com/JaRo123/CSC7300/blob/master/Project/Article.JPG
 Fig. 11. Graph presented in the article 
+
+
 ![Fig. 11](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2011.jpg)
-Fig. 11. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
+Fig. 12. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
 
 ![Fig. 12](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2012.jpg)
-Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster between two Experiments
+Fig. 13. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster between two Experiments
 
 ![Fig 13](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2013.JPG)
-Fig. 13. Clustering for the Scatter plot between two controls
+Fig. 14. Clustering for the Scatter plot between two controls
 
 
 
 ![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
-Fig. 14. Cluster in some of the top samples
+Fig. 15. Cluster in some of the top samples
 
 This section of the report are based on the following reference [4]. In this method we used correlation matrix to generate the score for all the input data observations. 
 ![PlotData](https://github.com/JaRo123/CSC7300/blob/master/Project/PCA%20plot%20data.jpg)
 ![Fig. 15](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2015.JPG)
-Fig. 15. PCA Plot and biplot for Comp1 vs Comp2
+Fig. 16. PCA Plot and biplot for Comp1 vs Comp2
 The data set for this experiment is not clustering good and it is hard to distinguish some separated clusters.  
 
 ![Fig. 16](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2016.jpg)
-Fig. 16. 3D plot for Comp1, Comp2, and Comp3
+Fig. 17. 3D plot for Comp1, Comp2, and Comp3
 
 ![Fig. 17](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2017.jpg)
-Fig. 17. 3D plot for Comp1, Comp2, and Comp3 with k-means 
+Fig. 18. 3D plot for Comp1, Comp2, and Comp3 with k-means 
 
 ### 5. Discussion
 This article reviewed the nutrient stress in diatoms and the results indicate that it can causes changes in transcript
