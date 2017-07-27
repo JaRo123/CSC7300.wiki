@@ -43,13 +43,16 @@ Fig. 7. The Volcano plot of the top 250 data
 
 
 ![Fig. 8](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%208.jpg)
-Fig. Heat Maps for Samples and Experiments
+Fig. 8. Heat Maps for Samples and Experiments
 
 
 
+![Fig. 9](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%209.jpg)
+Fig. 9. Cluster Dendrogram
 
 
-
+![Fig. 10](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2010.JPG)
+Fig. 10. Heat Maps for Samples and Experiments vs top results
 
 
 
