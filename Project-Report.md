@@ -58,8 +58,13 @@ Fig. 10. Heat Maps for Samples and Experiments vs top results
 Fig. 11. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
 
 ![Fig. 12](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2012.jpg)
-Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster between two Control
+Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster between two Experiments
 
+![Fig 13](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2013.JPG)
+Fig. 13. Clustering for the Scatter plot between two controls
+
+![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
+Fig. 14. Cluster in some of the top samples
 
 
 
