@@ -22,20 +22,7 @@ After 24 hours: GSM1961273 GSM1961274.
 ### 3. Data description
 In the article they have collected both microarray data and RNA-Seq data. In the data set for 12 samples they have 15,414 features. 
 Here is the data description:
-ExpressionSet (storageMode: lockedEnvironment)
-assayData: 15414 features, 12 samples 
-  element names: exprs 
-protocolData: none
-phenoData
-  sampleNames: GSM1961263 GSM1961264 ... GSM1961274 (12 total)
-  varLabels: title geo_accession ... data_row_count (36 total)
-  varMetadata: labelDescription
-featureData
-  featureNames: 29691 29692 ... 48790 (15414 total)
-  fvarLabels: ID Tp_Probe_ID ... SPOT_ID (5 total)
-  fvarMetadata: Column Description labelDescription
-experimentData: use 'experimentData(object)'
-Annotation: GPL15414
+![Data](https://github.com/JaRo123/CSC7300/blob/master/Project/Data.jpg)
 
 
 ### 4. Results
