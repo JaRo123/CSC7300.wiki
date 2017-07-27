@@ -69,6 +69,8 @@ Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster b
 ![Fig 13](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2013.JPG)
 Fig. 13. Clustering for the Scatter plot between two controls
 
+
+Heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance are presented in the following graph.
 ![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
 Fig. 14. Cluster in some of the top samples
 
