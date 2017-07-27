@@ -56,9 +56,9 @@ Fig. 8. Heat Maps for Samples and Experiments
 ![Fig. 9](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%209.jpg)
 Fig. 9. Cluster Dendrogram
 
-
+Heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance are presented in the following graph.
 ![Fig. 10](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2010.JPG)
-Fig. 10. Heat Maps for Samples and Experiments vs top results
+Fig. 10. Heat Maps for Samples and Experiments vs top selected expression clusters
 
 ![Fig. 11](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2011.jpg)
 Fig. 11. 2D Cluster Map a) Cluster between two Control   b) Cluster between Control and experiment
@@ -70,7 +70,7 @@ Fig. 12. 2D Cluster Map a) Cluster between Control and experiment   b) Cluster b
 Fig. 13. Clustering for the Scatter plot between two controls
 
 
-Heatmap for selected expression clusters representing the centroid log2 fold-change in transcript abundance are presented in the following graph.
+
 ![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
 Fig. 14. Cluster in some of the top samples
 
