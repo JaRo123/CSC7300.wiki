@@ -42,7 +42,8 @@ Fig. 5. Box plot of both control and experiment samples data after log 2 transfo
 
 ![Fig. 6.](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%206..jpg)
 Fig. 6. The volcano plot of all data
-This graph is similar to the results achieved by the article. According to the article, a large number of total gene models were significantly differentially expressed in both the microarray (n = 5073) and RNA-Seq (n = 7024) experiments, and 4038 of those genes were common to both. 
+
+This graph is similar to the results achieved by the article. According to the article, a large number of total gene models were significantly differentially expressed in both the microarray (n = 5073) and RNA-Seq (n = 7024) experiments, and 4038 of those genes were common to both [1]. 
 Our Graph also sho that a large number of genes are _significantly differentially expressed_. 
 I created the top 250 genes in the graph as it is appears in the figure 7. 
 
