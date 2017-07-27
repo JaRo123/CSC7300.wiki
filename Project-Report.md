@@ -67,12 +67,15 @@ Fig. 13. Clustering for the Scatter plot between two controls
 Fig. 14. Cluster in some of the top samples
 
 
+![Fig. 15](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2015.JPG)
+Fig. 15. PCA Plot and biplot for Comp1 vs Comp2
 
 
+![Fig. 16](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2016.jpg)
+Fig. 16. 3D plot for Comp1, Comp2, and Comp3
 
-
-
-
+![Fig. 17](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2017.jpg)
+Fig. 17. 3D plot for Comp1, Comp2, and Comp3 with k-means 
 
 ### 5. Discussion
 After creating the volcano plot we can see huge amount of genes are significantly differentially expressed. This is similar to the finding of the article.
