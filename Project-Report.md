@@ -2,7 +2,7 @@ Project Technical Report for CSC 7300: Bioinformatics I: Biological Databases an
 ### Project Title: Analyze the results of silicon starvation in a diatom algae paper (GEO accession: GSE75651)
 
 ### 1. Introduction
-One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels [1].
+One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels [1]. However, how diatoms sense and respond to nutrient deprivation is largely unknown.
 A picture of diatoms is presented if Fig. 1.
 ![Fig. 1](https://github.com/JaRo123/CSC7300/blob/master/Project/diatoms.jpg)
 Fig. 1. Diatoms Algae
@@ -76,7 +76,7 @@ This section of the report are based on the following reference [4]. In this met
 ![PlotData](https://github.com/JaRo123/CSC7300/blob/master/Project/PCA%20plot%20data.jpg)
 ![Fig. 15](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2015.JPG)
 Fig. 15. PCA Plot and biplot for Comp1 vs Comp2
-
+The data set for this experiment is not clustering good and it is hard to distinguish some separated clusters.  
 
 ![Fig. 16](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2016.jpg)
 Fig. 16. 3D plot for Comp1, Comp2, and Comp3
@@ -85,7 +85,8 @@ Fig. 16. 3D plot for Comp1, Comp2, and Comp3
 Fig. 17. 3D plot for Comp1, Comp2, and Comp3 with k-means 
 
 ### 5. Discussion
-After creating the volcano plot we can see huge amount of genes are significantly differentially expressed. This is similar to the finding of the article.
+This article reviewed the nutrient stress in diatoms and the results indicate that it can causes changes in transcript
+abundances and can cause dramatic shifts in cellular health and physiology. After creating the volcano plot we can see huge amount of genes are significantly differentially expressed. This is similar to the finding of the article.
 
 ### 6. Bibliography
 1- Smith, Sarah R., et al. "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana." New Phytologist 210.3 (2016): 890-904.
