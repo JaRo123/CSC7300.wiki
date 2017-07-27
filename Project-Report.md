@@ -72,7 +72,8 @@ Fig. 13. Clustering for the Scatter plot between two controls
 ![Fig. 14](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2014.JPG)
 Fig. 14. Cluster in some of the top samples
 
-This section of the report are based on the following reference [4]. 
+This section of the report are based on the following reference [4]. In this method we used correlation matrix to generate the score for all the input data observations. 
+![PlotData](https://github.com/JaRo123/CSC7300/blob/master/Project/PCA%20plot%20data.jpg)
 ![Fig. 15](https://github.com/JaRo123/CSC7300/blob/master/Project/Fig%2015.JPG)
 Fig. 15. PCA Plot and biplot for Comp1 vs Comp2
 
