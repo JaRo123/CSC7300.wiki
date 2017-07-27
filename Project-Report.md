@@ -4,7 +4,9 @@ Project Technical Report for CSC 7300: Bioinformatics I: Biological Databases an
 ### 1. Introduction
 Some species of algae contain a source of high value chemicals products which can be used in many health-promoting natural, therapeutic and biofuel applications. One of the most productive and successful photosynthetic taxa on Earth is Diatom Algae. Diatoms have a rapid growth rates and production of lipids, which making them a good candidate sources of renewable fuels [1]. However, how diatoms sense and respond to nutrient deprivation is largely unknown.
 A picture of diatoms is presented if Fig. 1.
+
 ![Fig. 1](https://github.com/JaRo123/CSC7300/blob/master/Project/diatoms.jpg)
+
 Fig. 1. Diatoms Algae
 
 Understanding the genome of specific algae can be very helpful in promoting growth of the species of interest, modified the algae that can grow in harsh environmental condition, and to achieve economically feasible and environmentally sustainable strains with high-quality and productivity [2]. Nowadays sequencing algal genomes is part of research in many labs around the world. Different tasks are performing to analyze the DNA, RNA and protein sequences and structures of the algae. In my research as a here at WSU, I am specifically interested in growth of microalgae with high lipid content for biofuel production. This projects helps me to have a new understanding about the effect of nutrient starvation on algae. 
