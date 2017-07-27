@@ -38,8 +38,12 @@ Fig. 5. Box plot of both control and experiment samples data after log 2 transfo
 Fig. 6. The volcano plot of all data
 
 
-
+![Fig. 7](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%207..jpg)
 Fig. 7. The Volcano plot of the top 250 data
+
+
+![Fig. 8](https://github.com/JaRo123/CSC7300/blob/master/Project/fig.%208.jpg)
+Fig. Heat Maps for Samples and Experiments
 
 
 
